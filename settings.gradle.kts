@@ -19,5 +19,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "photoview5"
+rootProject.name = "photoview6"
 include(":app")
+ 
